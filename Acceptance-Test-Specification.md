@@ -53,21 +53,22 @@ Hint: If you've created a new account on `profile.myclimateservices.eu` and you 
 3) Add another team member from you organisation with role *Team* to your study. (we've [asked](https://github.com/clarity-h2020/csis-technical-validation/issues/1) to appoint **two** users for testing the system from each organisation).
 Hint: Of course, the 2nd team member needs a profile on `myclimateservice.eu`, too.
 
-4) Edit the study context, fill in some information about your study (description, sector, ...) and select a city of your choice.
+4) Edit the study context, fill in some information about your study (study goal, sector, ...) and select a city of your choice.
 Hint: We are currently re-calculating input data for screening, so at the moment there are just a few cities available for screening.  
 
 5) While still editing the study context, create at least two different study scenarios, e.g. for comparing historical climate events to future climate events. 
 
 6) Select a Study Area on the Study Area Map.
 
-6) Once the new Study Area has been defined and saved, add it to the report. (include in report)
+7) Once the new Study Area has been defined and saved, add it to the report. (include in report)
 Hint: The map can be zoomed and panned, different map screen shots can be added to the report.
 
-7) Select a data package.
-Hint: The study is now ready to be calculated. Hazard Local Effects and Impact Calculation will take some time. The system will keep you updated on the status of the calculation.
+8) Select a data package.
+Hint: The study is now ready to be calculated, press the respective button to start the calculation.
+Hazard Local Effects and Impact Calculation will take some time. The system will keep you updated on the status of the calculation.
 
-8) When the calculation has finished, visit the steps HC, HC-LE and HC-EE and respective sub (data, table maps, ...), switch between different scenarios (table and maps), select / deselect some map layers, change the table sort order, export some table data, change the map view (zoom & pan), etc. and create several screen shots (include in the report) and add some titles and descriptions to the screen shots pictures (e.g. information of the selected scenario).
+9) When the calculation has finished, visit the steps HC, HC-LE and HC-EE and respective sub (data, table maps, ...), switch between different scenarios (table and maps), select / deselect some map layers, change the table sort order, export some table data, change the map view (zoom & pan), etc. and create several screen shots (include in the report) and add some titles and descriptions to the screen shots pictures (e.g. information of the selected scenario).
 
-9) In the RA/IA step, perform the same actions as above. Additionally, on the scenario analysis tab, change the selection of indicators and create screen shots for inclusion in report.
+10) In the RA/IA step, perform the same actions as above. Additionally, on the scenario analysis tab, change the selection of indicators and create screen shots for inclusion in report.
 
-10) Download and verify PDF report.
+11) Download and verify PDF report.
