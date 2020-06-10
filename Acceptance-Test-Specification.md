@@ -23,9 +23,10 @@ We create separate issues for each organisation in the [Technical Validation Rep
 - Date & Time, e.g. `2020-02-24 08:04:00`
 - Browser Version and Operating System, e.g. `Firefox 73.0.1 (64-Bit) / Windows 10`
 - Screenshot
+
 Additionally:
-- Description of the expected behaviour, e.g. *"the table should show some values"*
-- Please describe the actual behaviour, e.g. *"the table shows an error message: 'not logged in' instead"*
+- Description of the *expected* behaviour, e.g. *"the table should show some values"*
+- Description of the *actual* behaviour, e.g. *"the table shows an error message: 'not logged in' instead"*
 - Description of the steps that can be taken to reproduce the issue, e.g. *"select the study scenario 'XYZ' from the list"*
 
 **Optional** but helpful: 
