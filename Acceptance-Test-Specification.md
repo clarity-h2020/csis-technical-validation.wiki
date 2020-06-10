@@ -30,7 +30,15 @@ Additionally:
 - Description of the steps that can be taken to reproduce the issue, e.g. *"select the study scenario 'XYZ' from the list"*
 
 **Optional** but helpful: 
-In case of unexpected or erratic behaviour in embedded web applications like [Map Component](https://github.com/clarity-h2020/map-component),  [Table Component](https://github.com/clarity-h2020/simple-table-component) and [Scenario Analysis Tool](https://github.com/clarity-h2020/scenario-analysis/issues), please press `CTRL+SHIFT+i` to view the Browser console. Press `CTRL+A` (or right mouse button and choose context menu entry 'select all') and press `CTRL+C` to copy the debug log to the clipboard. Add a new comment to the issue and paste the debug log.
+In case of unexpected or erratic behaviour in embedded web applications like [Map Component](https://github.com/clarity-h2020/map-component),  [Table Component](https://github.com/clarity-h2020/simple-table-component) and [Scenario Analysis Tool](https://github.com/clarity-h2020/scenario-analysis/issues), please press `CTRL+SHIFT+i` to view the Browser console.
+
+In **Firefox** and **Chrome** there is the possibility to save the content of the console window to a text file:
+
+![image](https://user-images.githubusercontent.com/1788226/84262105-4a77fc00-ab1d-11ea-8f21-f0389455ace9.png)
+
+![image](https://user-images.githubusercontent.com/1788226/84262360-c40fea00-ab1d-11ea-919d-275f365ad8ab.png)
+
+This file can be added to the respective issue (drag & drop).
 
 ## 'Walkthrough'
 
