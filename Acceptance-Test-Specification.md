@@ -44,7 +44,7 @@ This file can be added to the respective issue (drag & drop).
 
 Those are the actions that have to be undertaken by testers. At the end of the process, you should be able to download a PDF with the result of the personalised screening.
 
-The description of the steps is intentionally a bit vague, since the system *should* be self-explaining. However, at the moment it is [not](https://github.com/clarity-h2020/docker-drupal/issues/141). Fortunately, end users don't have to figure out by themselves how to use it. There are some videos available that explain the basic workflow for creating a screening study:
+The description of the steps is intentionally a bit vague, since the system *should* be self-explaining. Fortunately, end users don't have to figure out by themselves how to use it. There are some videos available that explain the basic workflow for creating a screening study:
 
 - [The CLARITY methodology explained](https://www.youtube.com/watch?v=_MvO_MqTPA0)
 - [CLARITY CSIS: Create a profile](https://www.youtube.com/watch?v=PQOr0diQrPI)
