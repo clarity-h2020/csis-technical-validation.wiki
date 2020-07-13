@@ -49,6 +49,7 @@ The description of the steps is intentionally a bit vague, since the system *sho
 - [The CLARITY methodology explained](https://www.youtube.com/watch?v=_MvO_MqTPA0)
 - [CLARITY CSIS: Create a profile](https://www.youtube.com/watch?v=PQOr0diQrPI)
 - [CLARITY CSIS: Create a study](https://www.youtube.com/watch?v=AyfIRvPuZOM)
+- [CLARITY CSIS Screening Tutorial](https://newrepository.atosresearch.eu/remote.php/webdav/CLARITY/Events/Webinars/2020-xx-xx%20CSIS%20screening%20tutorial/CSIS%20Screening%20Tutorial.pptx)
 
 If you still get stuck at some point in the walkthrough please add new comment and describe the usability problem.  
 
